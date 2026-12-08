@@ -1438,6 +1438,9 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
+- **[GLP1Prices.co](https://github.com/founden-bot/glp1-price-index)** `Official` `TypeScript` - Daily US GLP-1 cash-pay price index (`https://glp1prices.co/api/mcp`): 1,260+ verified tirzepatide and semaglutide cash prices, Zepbound vials by dose, HSA/FSA clinics, and 89 primary-source 2027 coverage policies. Remote, read-only, no key.
+  `healthcare` `pricing` `glp-1` `remote`
+
 - **[10ML Perfume Finder](https://github.com/10ml-com/perfume-finder-mcp)** `Official` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
 - **[Academic Paper Search & DOI Lookup MCP](https://apify.com/publicrecords/crossref-papers-doi-lookup)** `JavaScript` — Search Crossref scholarly works or look up DOIs for title, authors, journal, citation counts and retraction flags. ([source](https://github.com/GeminiGeorge22/publicrecords-mcp))  
