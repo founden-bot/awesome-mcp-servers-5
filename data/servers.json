@@ -17669,6 +17669,34 @@
     ]
   },
   {
+    "name": "EVLease.net",
+    "url": "https://github.com/founden-bot/evlease-mcp",
+    "description": "Hosted MCP server for comparing electric car lease, UK salary sacrifice, EV loan and home charger offers in 14 countries by effective monthly cost, with each country's EV company-car tax rule.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "EVLease.net",
+    "tags": [
+      "electric-vehicles",
+      "car-leasing",
+      "price-comparison",
+      "remote"
+    ],
+    "official": true,
+    "repository": "https://github.com/founden-bot/evlease-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://evlease.net/api/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Screenpipe",
     "url": "https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp",
     "description": "Search locally captured screen text and audio history via MCP under the Screenpipe Commercial License, with optional cloud features and connected AI clients able to transmit context off-device.",
